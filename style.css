@@ -112,6 +112,65 @@
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
  }
 
+
+/* responsive.css */
+
+/* Mobile devices (portrait, up to 576px) */
+@media (max-width: 576px) {
+    .navbar {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .search {
+        flex-direction: column;
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    .tool {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 10px;
+    }
+
+    .contant1 {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 10px;
+    }
+}
+
+/* Tablets (landscape, 577px to 768px) */
+@media (min-width: 577px) and (max-width: 768px) {
+    .contant1 {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+}
+
+/* Medium Devices (769px to 992px) */
+@media (min-width: 769px) and (max-width: 992px) {
+    .contant1 {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 25px;
+    }
+}
+
+/* Large Devices (993px and up) */
+@media (min-width: 993px) {
+    .contant1 {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 30px;
+    }
+}
+
+
  .link {
     margin-top: 10px;
  }
